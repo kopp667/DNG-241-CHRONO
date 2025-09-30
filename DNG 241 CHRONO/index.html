@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DNG 241 CHRONO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DNG 241 CHRONO</h1>
+    <nav aria-label="Menu principal">
+      <a href="#" aria-label="Accueil">Accueil</a>
+      <a href="#produits" aria-label="Voir les montres">Montres</a>
+      <a href="#contact" aria-label="Contactez-nous">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Bannière principale">
+      <div class="hero-content">
+        <span class="eyebrow">Nouvelle collection 2025</span>
+        <h2>L'élégance au poignet</h2>
+        <p class="subtitle">Découvrez nos montres haut de gamme: authenticité certifiée, service premium, livraison rapide.</p>
+        <div class="hero-ctas">
+          <a href="#produits" class="btn btn-primary" aria-label="Voir les produits">Voir les produits</a>
+          <a href="#contact" class="btn btn-secondary" aria-label="Nous contacter">Nous contacter</a>
+        </div>
+        <div class="kpis" aria-label="Points clés">
+          <div class="kpi">
+            <strong>+500</strong>
+            <span>Clients satisfaits</span>
+          </div>
+          <div class="kpi">
+            <strong>Authenticité</strong>
+            <span>Certifiée</span>
+          </div>
+          <div class="kpi">
+            <strong>Livraison</strong>
+            <span>Partout au Sénégal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produits" class="products" aria-label="Nos montres">
+      <h2>Nos Montres</h2>
+      <div class="product-filters" role="group" aria-label="Filtres produits">
+        <button class="filter-btn is-active" data-filter="all" aria-pressed="true">Tous</button>
+        <button class="filter-btn" data-filter="new" aria-pressed="false">Nouveau</button>
+        <button class="filter-btn" data-filter="best" aria-pressed="false">Best-seller</button>
+      </div>
+      <div class="product-grid">
+        <!-- Produit 1 -->
+        <article class="product-card" data-tags="new" aria-label="Montre Classique">
+          <span class="badge badge-new" aria-label="Nouveau">Nouveau</span>
+          <img src="panerei.jpg" alt="Photo de la Montre Classique, boîtier argenté et bracelet cuir noir" width="180" height="180">
+          <h3>Montre Classique</h3>
+          <p class="price">150 €</p>
+          <button onclick="acheter('Montre Classique')" aria-label="Acheter Montre Classique">Acheter</button>
+        </article>
+
+        <!-- Produit 2 -->
+        <article class="product-card" aria-label="Montre Sport">
+          <img src="rolex.webp" alt="Photo de la Montre Sport, boîtier noir et bracelet silicone bleu" width="180" height="180">
+          <h3>Montre Sport</h3>
+          <p class="price">220 €</p>
+          <button onclick="acheter('Montre Sport')" aria-label="Acheter Montre Sport">Acheter</button>
+        </article>
+
+        <!-- Produit 3 -->
+        <article class="product-card" data-tags="best" aria-label="Montre Luxe">
+          <span class="badge badge-best" aria-label="Best-seller">Best-seller</span>
+          <img src="montre-luxe.jpeg" alt="Photo de la Montre Luxe, boîtier doré et bracelet cuir marron" width="180" height="180">
+          <h3>Montre Luxe</h3>
+          <p class="price">399 €</p>
+          <button onclick="acheter('Montre Luxe')" aria-label="Acheter Montre Luxe">Acheter</button>
+        </article>
+
+        <!-- Produit 4 -->
+        <article class="product-card" aria-label="Montre Luxe 2">
+          <img src="patek.avif" alt="Photo de la Montre Luxe 2, boîtier platine et bracelet cuir noir" width="180" height="180">
+          <h3>Montre Luxe</h3>
+          <p class="price">399 €</p>
+          <button onclick="acheter('Montre Luxe')" aria-label="Acheter Montre Luxe">Acheter</button>
+        </article>
+        
+        <!-- Modèle 5 -->
+        <article class="product-card" data-tags="best" aria-label="Audemars Piguet Royal Oak">
+          <span class="badge badge-best" aria-label="Best-seller">Best-seller</span>
+          <img src="943d5b97cc_audemars-piguet-royal-oak-offshore-tourbillon-chronograph-18-kt-rose-gold-mens-watch-26257okood002ca01-26257okood002ca01_v1_rright.jpg" alt="Audemars Piguet Royal Oak, boîtier acier et bracelet intégré" width="180" height="180">
+          <h3>Audemars Piguet Royal Oak</h3>
+          <p class="price">35 900 €</p>
+          <button onclick="acheter('Audemars Piguet Royal Oak')" aria-label="Acheter Audemars Piguet Royal Oak">Acheter</button>
+        </article>
+
+        <!-- Modèle 6 -->
+        <article class="product-card" data-tags="new" aria-label="Omega Speedmaster">
+          <span class="badge badge-new" aria-label="Nouveau">Nouveau</span>
+          <img src="omega.avif" alt="Omega Speedmaster, chronographe iconique" width="180" height="180">
+          <h3>Omega Speedmaster</h3>
+          <p class="price">6 800 €</p>
+          <button onclick="acheter('Omega Speedmaster')" aria-label="Acheter Omega Speedmaster">Acheter</button>
+        </article>
+
+        <!-- Modèle 7 -->
+        <article class="product-card" aria-label="Cartier Santos">
+          <img src="Cartier-Santos-.png" alt="Cartier Santos, boîtier carré et rivets iconiques" width="180" height="180">
+          <h3>Cartier Santos</h3>
+          <p class="price">8 400 €</p>
+          <button onclick="acheter('Cartier Santos')" aria-label="Acheter Cartier Santos">Acheter</button>
+        </article>
+
+        <!-- Modèle 8 -->
+        <article class="product-card" aria-label="Hublot Big Bang">
+          <img src="hublot-big-bang-.webp" alt="Hublot Big Bang, design audacieux" width="180" height="180">
+          <h3>Hublot Big Bang</h3>
+          <p class="price">12 300 €</p>
+          <button onclick="acheter('Hublot Big Bang')" aria-label="Acheter Hublot Big Bang">Acheter</button>
+        </article>
+        
+      </div>
+    </section>
+
+    <section id="fondateur" class="founder" aria-label="Porteur du projet">
+      <div class="founder-card">
+        <img src="ceo.jpg" alt="Photo de DJIBRIL DIENG" loading="lazy" decoding="async" fetchpriority="low" width="170" height="170">
+        <div class="founder-info">
+          <h2>DJIBRIL DIENG</h2>
+          <p class="role">CEO de DNG 241 CHRONO</p>
+          <p class="bio">Passionné d’horlogerie et d’excellence, DJIBRIL DIENG dirige DNG 241 CHRONO avec une vision claire : proposer des montres authentiques, un service premium et une expérience client irréprochable au Sénégal et au-delà.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-label="Formulaire de contact">
+      <h2>Contactez-nous</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">Une question sur un modèle, une commande ou un rendez-vous ? Notre équipe vous répond rapidement.</p>
+          <div class="info-cards">
+            <div class="info-card" aria-label="Email">
+              <div class="info-icon">@</div>
+              <div>
+                <div class="info-title">Email</div>
+                <a href="mailto:ddieng0204@gmail.com">ddieng0204@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-card" aria-label="Téléphone">
+              <div class="info-icon">☎</div>
+              <div>
+                <div class="info-title">Téléphone</div>
+                <a href="tel:+221776706586">+221 77 670 65 86</a>
+              </div>
+            </div>
+            <div class="info-card" aria-label="WhatsApp">
+              <div class="info-icon">💬</div>
+              <div>
+                <div class="info-title">WhatsApp</div>
+                <a href="https://wa.me/221776706586" target="_blank" rel="noopener">Chattez avec nous</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="formContact" autocomplete="on">
+            <div class="field">
+              <input type="text" id="nom" name="nom" placeholder=" " required aria-required="true" aria-label="Nom">
+              <label for="nom">Nom</label>
+            </div>
+
+            <div class="field">
+              <input type="email" id="email" name="email" placeholder=" " required aria-required="true" aria-label="Email">
+              <label for="email">Email</label>
+            </div>
+
+            <div class="field">
+              <textarea id="message" name="message" rows="4" placeholder=" " required aria-required="true" aria-label="Message"></textarea>
+              <label for="message">Votre message</label>
+            </div>
+
+            <button type="submit" class="btn-primary" aria-label="Envoyer le message">Envoyer</button>
+            <div class="form-note">En envoyant, vous acceptez notre politique de confidentialité.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 DNG 241 CHRONO. Tous droits réservés.</p>
+      <nav class="footer-links" aria-label="Liens de bas de page">
+        <a href="#" aria-label="Mentions légales">Mentions légales</a>
+        <a href="#" aria-label="Politique de confidentialité">Confidentialité</a>
+        <a href="#contact" aria-label="Contact">Contact</a>
+      </nav>
+      <div class="footer-social" aria-label="Réseaux sociaux">
+        <a href="https://wa.me/221776706586" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0012.01 0C5.41 0 .07 5.34.07 11.94c0 2.1.55 4.16 1.6 5.98L0 24l6.25-1.63a11.9 11.9 0 005.76 1.5h.01c6.6 0 11.94-5.34 11.94-11.94 0-3.19-1.24-6.19-3.44-8.45zM12.02 21.3a9.3 9.3 0 01-4.74-1.3l-.34-.2-3.7.96.99-3.6-.22-.37a9.26 9.26 0 01-1.39-4.85c0-5.12 4.17-9.29 9.3-9.29 2.48 0 4.81.97 6.56 2.72a9.22 9.22 0 012.72 6.56c0 5.13-4.17 9.3-9.3 9.3zm5.32-6.96c-.29-.15-1.72-.85-1.99-.94-.27-.1-.46-.15-.66.14-.2.29-.76.94-.93 1.13-.17.2-.34.22-.63.07-.29-.15-1.2-.44-2.3-1.4-.85-.76-1.42-1.7-1.59-1.98-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.14-.17.19-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.59-.9-2.18-.24-.58-.48-.5-.66-.51l-.56-.01c-.2 0-.52.07-.79.37-.27.29-1.04 1-1.04 2.43s1.07 2.82 1.22 3.02c.15.2 2.1 3.21 5.09 4.5.71.31 1.26.5 1.69.64.71.23 1.36.2 1.88.12.57-.09 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.07 1.17.06 1.8.25 2.22.42.56.22.96.49 1.38.91.43.42.7.82.92 1.38.17.42.36 1.05.42 2.22.07 1.19.07 1.59.07 4.8s0 3.61-.07 4.8c-.06 1.17-.25 1.8-.42 2.22a3.9 3.9 0 01-.91 1.38 3.9 3.9 0 01-1.38.91c-.42.17-1.05.36-2.22.42-1.19.07-1.59.07-4.8.07s-3.61 0-4.8-.07c-1.17-.06-1.8-.25-2.22-.42a3.9 3.9 0 01-1.38-.91 3.9 3.9 0 01-.91-1.38c-.17-.42-.36-1.05-.42-2.22C2.2 15.61 2.2 15.21 2.2 12s0-3.61.07-4.8c.06-1.17.25-1.8.42-2.22.22-.56.49-.96.91-1.38.42-.43.82-.7 1.38-.92.42-.17 1.05-.36 2.22-.42C8.39 2.2 8.79 2.2 12 2.2zm0 1.8c-3.16 0-3.53 0-4.77.07-.99.05-1.53.21-1.88.35-.47.18-.8.39-1.15.74-.35.35-.56.68-.74 1.15-.14.35-.3.89-.35 1.88-.07 1.24-.07 1.61-.07 4.77s0 3.53.07 4.77c.05.99.21 1.53.35 1.88.18.47.39.8.74 1.15.35.35.68.56 1.15.74.35.14.89.3 1.88.35 1.24.07 1.61.07 4.77.07s3.53 0 4.77-.07c.99-.05 1.53-.21 1.88-.35.47-.18.8-.39 1.15-.74.35-.35.56-.68.74-1.15.14-.35.3-.89.35-1.88.07-1.24.07-1.61.07-4.77s0-3.53-.07-4.77c-.05-.99-.21-1.53-.35-1.88a3.1 3.1 0 00-.74-1.15 3.1 3.1 0 00-1.15-.74c-.35-.14-.89-.3-1.88-.35-1.24-.07-1.61-.07-4.77-.07zm0 3.3a6.7 6.7 0 110 13.4 6.7 6.7 0 010-13.4zm0 1.8a4.9 4.9 0 100 9.8 4.9 4.9 0 000-9.8zM18.2 5.8a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
